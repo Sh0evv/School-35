@@ -1,0 +1,359 @@
+{
+  "label": "optimized-standard",
+  "url": "http://127.0.0.1:4173",
+  "date": "2026-12-17T03:27:35.901Z",
+  "results": [
+    {
+      "viewport": "1366x768",
+      "scroll": {
+        "frames": 313,
+        "duration": 5530.5,
+        "averageFps": 60.00191699415316,
+        "p95FrameMs": 16.899999999999864,
+        "droppedFrames": 0,
+        "scrollHeight": 7094
+      },
+      "webVitals": {
+        "lcpMs": 76,
+        "cls": 0,
+        "longTasks": 0,
+        "longestLongTaskMs": 0
+      },
+      "mainThread": {
+        "scriptMs": 111.2,
+        "layoutMs": 2.2,
+        "styleMs": 27.6,
+        "paintMs": 4.1,
+        "compositeMs": 0,
+        "rasterMs": 18.9,
+        "traceLongTasks": 0,
+        "traceLongestTaskMs": 0
+      },
+      "memory": {
+        "jsHeapMb": 4.4,
+        "domNodes": 295
+      },
+      "resources": {
+        "transferKb": 83.8,
+        "decodedImagesMb": 6.3,
+        "images": 8,
+        "details": [
+          {
+            "source": "http://127.0.0.1:4173/images/stem-opening-1280.webp",
+            "width": 710,
+            "height": 473
+          },
+          {
+            "source": "http://127.0.0.1:4173/images/yusufbekov.jpg",
+            "width": 183,
+            "height": 275
+          },
+          {
+            "source": "http://127.0.0.1:4173/images/unesco-7997.jpg",
+            "width": 610,
+            "height": 342
+          },
+          {
+            "source": "http://127.0.0.1:4173/images/stem-opening-1280.webp",
+            "width": 464,
+            "height": 309
+          },
+          {
+            "source": "http://127.0.0.1:4173/images/unesco-7997.jpg",
+            "width": 610,
+            "height": 342
+          },
+          {
+            "source": "http://127.0.0.1:4173/images/unesco-7766.webp",
+            "width": 375,
+            "height": 624
+          },
+          {
+            "source": "http://127.0.0.1:4173/images/unesco-7771.jpg",
+            "width": 375,
+            "height": 624
+          },
+          {
+            "source": "http://127.0.0.1:4173/images/unesco-7905.jpg",
+            "width": 375,
+            "height": 624
+          }
+        ]
+      },
+      "mutationsDuringRun": 552,
+      "interactions": {
+        "language": "ru",
+        "lightboxOpened": false,
+        "lightboxClosed": false,
+        "presentationMode": false,
+        "presentationAdvanced": true,
+        "performanceMode": "standard"
+      },
+      "consoleErrors": []
+    },
+    {
+      "viewport": "1920x1080",
+      "scroll": {
+        "frames": 313,
+        "duration": 5515.199999999953,
+        "averageFps": 59.99961661586827,
+        "p95FrameMs": 16.899999999999636,
+        "droppedFrames": 0,
+        "scrollHeight": 8287
+      },
+      "webVitals": {
+        "lcpMs": 96,
+        "cls": 0,
+        "longTasks": 0,
+        "longestLongTaskMs": 0
+      },
+      "mainThread": {
+        "scriptMs": 104,
+        "layoutMs": 1.9,
+        "styleMs": 16.8,
+        "paintMs": 5.9,
+        "compositeMs": 0,
+        "rasterMs": 42.9,
+        "traceLongTasks": 0,
+        "traceLongestTaskMs": 0
+      },
+      "memory": {
+        "jsHeapMb": 7.5,
+        "domNodes": 295
+      },
+      "resources": {
+        "transferKb": 2.9,
+        "decodedImagesMb": 8.1,
+        "images": 8,
+        "details": [
+          {
+            "source": "http://127.0.0.1:4173/images/stem-opening-1280.webp",
+            "width": 998,
+            "height": 665
+          },
+          {
+            "source": "http://127.0.0.1:4173/images/yusufbekov.jpg",
+            "width": 183,
+            "height": 275
+          },
+          {
+            "source": "http://127.0.0.1:4173/images/unesco-7997.jpg",
+            "width": 610,
+            "height": 342
+          },
+          {
+            "source": "http://127.0.0.1:4173/images/stem-opening-1280.webp",
+            "width": 652,
+            "height": 435
+          },
+          {
+            "source": "http://127.0.0.1:4173/images/unesco-7997.jpg",
+            "width": 610,
+            "height": 342
+          },
+          {
+            "source": "http://127.0.0.1:4173/images/unesco-7766.webp",
+            "width": 375,
+            "height": 624
+          },
+          {
+            "source": "http://127.0.0.1:4173/images/unesco-7771.jpg",
+            "width": 375,
+            "height": 624
+          },
+          {
+            "source": "http://127.0.0.1:4173/images/unesco-7905.jpg",
+            "width": 375,
+            "height": 624
+          }
+        ]
+      },
+      "mutationsDuringRun": 619,
+      "interactions": {
+        "language": "ru",
+        "lightboxOpened": false,
+        "lightboxClosed": false,
+        "presentationMode": false,
+        "presentationAdvanced": true,
+        "performanceMode": "standard"
+      },
+      "consoleErrors": []
+    },
+    {
+      "viewport": "3840x2160",
+      "scroll": {
+        "frames": 310,
+        "duration": 5537.699999999953,
+        "averageFps": 59.42567956140016,
+        "p95FrameMs": 16.90000000000009,
+        "droppedFrames": 3,
+        "scrollHeight": 11779
+      },
+      "webVitals": {
+        "lcpMs": 104,
+        "cls": 0,
+        "longTasks": 0,
+        "longestLongTaskMs": 0
+      },
+      "mainThread": {
+        "scriptMs": 217.8,
+        "layoutMs": 0,
+        "styleMs": 11.2,
+        "paintMs": 8.1,
+        "compositeMs": 0,
+        "rasterMs": 58.7,
+        "traceLongTasks": 0,
+        "traceLongestTaskMs": 0
+      },
+      "memory": {
+        "jsHeapMb": 3.5,
+        "domNodes": 295
+      },
+      "resources": {
+        "transferKb": 2.6,
+        "decodedImagesMb": 18.9,
+        "images": 8,
+        "details": [
+          {
+            "source": "http://127.0.0.1:4173/images/stem-opening-2048.webp",
+            "width": 1996,
+            "height": 1330
+          },
+          {
+            "source": "http://127.0.0.1:4173/images/yusufbekov.jpg",
+            "width": 183,
+            "height": 275
+          },
+          {
+            "source": "http://127.0.0.1:4173/images/unesco-7997.jpg",
+            "width": 610,
+            "height": 342
+          },
+          {
+            "source": "http://127.0.0.1:4173/images/stem-opening-2048.webp",
+            "width": 1305,
+            "height": 870
+          },
+          {
+            "source": "http://127.0.0.1:4173/images/unesco-7997.jpg",
+            "width": 610,
+            "height": 342
+          },
+          {
+            "source": "http://127.0.0.1:4173/images/unesco-7766.webp",
+            "width": 375,
+            "height": 624
+          },
+          {
+            "source": "http://127.0.0.1:4173/images/unesco-7771.jpg",
+            "width": 375,
+            "height": 624
+          },
+          {
+            "source": "http://127.0.0.1:4173/images/unesco-7905.jpg",
+            "width": 375,
+            "height": 624
+          }
+        ]
+      },
+      "mutationsDuringRun": 538,
+      "interactions": {
+        "language": "ru",
+        "lightboxOpened": false,
+        "lightboxClosed": false,
+        "presentationMode": false,
+        "presentationAdvanced": true,
+        "performanceMode": "standard"
+      },
+      "consoleErrors": []
+    },
+    {
+      "viewport": "390x844",
+      "scroll": {
+        "frames": 304,
+        "duration": 5511.5,
+        "averageFps": 58.27885666085156,
+        "p95FrameMs": 16.90000000000009,
+        "droppedFrames": 3,
+        "scrollHeight": 8274
+      },
+      "webVitals": {
+        "lcpMs": 140,
+        "cls": 0,
+        "longTasks": 0,
+        "longestLongTaskMs": 0
+      },
+      "mainThread": {
+        "scriptMs": 128.5,
+        "layoutMs": 0,
+        "styleMs": 2.4,
+        "paintMs": 1,
+        "compositeMs": 0,
+        "rasterMs": 4.4,
+        "traceLongTasks": 1,
+        "traceLongestTaskMs": 116.6
+      },
+      "memory": {
+        "jsHeapMb": 4.9,
+        "domNodes": 295
+      },
+      "resources": {
+        "transferKb": 2.6,
+        "decodedImagesMb": 5.2,
+        "images": 8,
+        "details": [
+          {
+            "source": "http://127.0.0.1:4173/images/stem-opening-640.webp",
+            "width": 390,
+            "height": 259
+          },
+          {
+            "source": "http://127.0.0.1:4173/images/yusufbekov.jpg",
+            "width": 183,
+            "height": 275
+          },
+          {
+            "source": "http://127.0.0.1:4173/images/unesco-7997.jpg",
+            "width": 610,
+            "height": 342
+          },
+          {
+            "source": "http://127.0.0.1:4173/images/stem-opening-640.webp",
+            "width": 390,
+            "height": 259
+          },
+          {
+            "source": "http://127.0.0.1:4173/images/unesco-7997.jpg",
+            "width": 610,
+            "height": 342
+          },
+          {
+            "source": "http://127.0.0.1:4173/images/unesco-7766.webp",
+            "width": 375,
+            "height": 624
+          },
+          {
+            "source": "http://127.0.0.1:4173/images/unesco-7771.jpg",
+            "width": 375,
+            "height": 624
+          },
+          {
+            "source": "http://127.0.0.1:4173/images/unesco-7905.jpg",
+            "width": 375,
+            "height": 624
+          }
+        ]
+      },
+      "mutationsDuringRun": 315,
+      "interactions": {
+        "language": "ru",
+        "lightboxOpened": false,
+        "lightboxClosed": false,
+        "presentationMode": false,
+        "presentationAdvanced": true,
+        "performanceMode": "standard"
+      },
+      "consoleErrors": []
+    }
+  ]
+}
